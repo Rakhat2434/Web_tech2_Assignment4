@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+  <title>Admin - Tech Weather Store</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="header-content">
+        <div>
+          <h1>🛠️ Admin Panel</h1>
+          <p>Manage products (admin only)</p>
+        </div>
+      </div>
+
+      <nav class="nav">
+        <a class="nav-link" href="index.html">🏠 Home</a>
+        <a class="nav-link" href="about.html">ℹ️ About</a>
+        <a class="nav-link active" href="admin.html">🛠️ Admin</a>
+        <div class="nav-right">
+          <a class="nav-link" href="login.html" id="navLogin">🔐 Login</a>
+          <a class="nav-link" href="register.html" id="navRegister">📝 Register</a>
+          <button class="nav-link nav-btn hidden" id="navLogout">🚪 Logout</button>
+        </div>
+      </nav>
+    </header>
+
+    <div id="error" class="error hidden"></div>
+
+    <section class="page-card">
+      <div class="page-title">➕ Create / Update Product</div>
+      <div class="page-subtitle">If you select an item below, this form becomes “edit mode”.</div>
+
+      <div class="form-grid">
+        <input id="editId" type="text" placeholder="Product ID (auto)" disabled />
+
+        <label>Name</label>
+        <input id="name" type="text" placeholder="Product name" />
+
+        <label>Price</label>
+        <input id="price" type="number" min="0" placeholder="100" />
+
+        <label>Description</label>
+        <textarea id="description" placeholder="Description..."></textarea>
+
+        <label>Category</label>
+        <input id="category" type="text" placeholder="tech / clothes ..." />
+
+        <label>Icon</label>
+        <input id="icon" type="text" placeholder="📦" />
+
+        <label>Weather</label>
+        <select id="weather">
+          <option value="all">all</option>
+          <option value="hot">hot</option>
+          <option value="cold">cold</option>
+          <option value="rain">rain</option>
+        </select>
+
+        <label>Stock</label>
+        <input id="stock" type="number" min="0" value="0" />
+
+        <label>Active</label>
+        <select id="isActive">
+          <option value="true" selected>true</option>
+          <option value="false">false</option>
+        </select>
+
+        <div class="btn-row">
+          <button onclick="saveProduct()">💾 Save</button>
+          <button class="btn-secondary" onclick="resetForm()">🧹 Clear</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="page-card">
+      <div class="page-title">📦 Products</div>
+      <div class="page-subtitle">Click a row to edit.</div>
+
+      <div style="overflow:auto;">
+        <table class="table">
+          <thead>
+            <tr>
+              <th>Icon</th>
+              <th>Name</th>
+              <th>Price</th>
+              <th>Weather</th>
+              <th>Active</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+          <tbody id="productsTable"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <footer>
+      <p>© 2025 Tech Weather Store</p>
+    </footer>
+  </div>
+
+  <script src="common.js"></script>
+  <script src="admin.js"></script>
+</body>
+</html>

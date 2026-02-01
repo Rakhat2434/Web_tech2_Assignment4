@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+  <title>About - Tech Weather Store</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="header-content">
+        <div>
+          <h1>ℹ️ About Project</h1>
+          <p>What this website does and what APIs are used</p>
+        </div>
+      </div>
+
+      <nav class="nav">
+        <a class="nav-link" href="index.html">🏠 Home</a>
+        <a class="nav-link active" href="about.html">ℹ️ About</a>
+        <a class="nav-link" href="admin.html">🛠️ Admin</a>
+        <div class="nav-right">
+          <a class="nav-link" href="login.html" id="navLogin">🔐 Login</a>
+          <a class="nav-link" href="register.html" id="navRegister">📝 Register</a>
+          <button class="nav-link nav-btn hidden" id="navLogout">🚪 Logout</button>
+        </div>
+      </nav>
+    </header>
+
+    <section class="page-card">
+      <div class="page-title">⚡ Tech Weather Store</div>
+      <div class="page-subtitle">
+        Smart shopping recommendations based on your local weather.
+      </div>
+
+      <div class="form-grid">
+        <div class="badge">✅ Weather-based recommendations</div>
+        <div class="badge">✅ Currency conversion by country</div>
+        <div class="badge">✅ Tech news feed</div>
+        <div class="badge">✅ MongoDB products</div>
+        <div class="badge">✅ Reviews (secondary object)</div>
+        <div class="badge">✅ JWT Auth + RBAC (admin)</div>
+      </div>
+
+      <div style="margin-top:18px; color: var(--gray-700);">
+        <p><strong>Frontend:</strong> HTML/CSS/JS (public folder)</p>
+        <p><strong>Backend:</strong> Node.js + Express</p>
+        <p><strong>Database:</strong> MongoDB + Mongoose</p>
+        <p><strong>API:</strong> /api/weather, /api/products, /api/news, /api/currency, /api/reviews, /api/auth</p>
+      </div>
+    </section>
+
+    <footer>
+      <p>© 2025 Tech Weather Store | Assignment</p>
+    </footer>
+  </div>
+
+  <script src="common.js"></script>
+</body>
+</html>

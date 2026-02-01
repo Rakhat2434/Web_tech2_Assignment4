@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+  <title>Product - Tech Weather Store</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="header-content">
+        <div>
+          <h1>⚡ Tech Weather Store</h1>
+          <p>Product details & reviews</p>
+        </div>
+        <a class="nav-link" href="index.html">⬅ Back</a>
+      </div>
+
+      <nav class="nav">
+        <a class="nav-link" href="index.html">🏠 Home</a>
+        <a class="nav-link" href="about.html">ℹ️ About</a>
+        <a class="nav-link" href="admin.html">🛠️ Admin</a>
+        <div class="nav-right">
+          <a class="nav-link" href="login.html" id="navLogin">🔐 Login</a>
+          <a class="nav-link" href="register.html" id="navRegister">📝 Register</a>
+          <button class="nav-link nav-btn hidden" id="navLogout">🚪 Logout</button>
+        </div>
+      </nav>
+    </header>
+
+    <div id="error" class="error hidden"></div>
+
+    <section class="page-card">
+      <div class="product-detail">
+        <div>
+          <div class="page-title" id="pName">Loading...</div>
+          <div class="page-subtitle" id="pDesc"></div>
+          <div class="btn-row">
+            <span class="badge" id="pCategory">📦 category</span>
+            <span class="badge" id="pWeather">🌦️ weather</span>
+            <span class="badge" id="pActive">✅ active</span>
+          </div>
+        </div>
+
+        <div>
+          <div class="page-title" id="pPrice">$0</div>
+          <div class="page-subtitle">Stock: <span id="pStock">0</span></div>
+          <button onclick="goHome()">Continue shopping</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="page-card">
+      <div class="page-title">⭐ Reviews</div>
+      <div class="page-subtitle">Add review (requires login)</div>
+
+      <div class="form-grid">
+        <label>Rating (1-5)</label>
+        <input id="rating" type="number" min="1" max="5" value="5" />
+
+        <label>Comment</label>
+        <textarea id="comment" placeholder="Write your review..."></textarea>
+
+        <div class="btn-row">
+          <button onclick="addReview()">Submit review</button>
+        </div>
+      </div>
+
+      <div class="reviews-list" id="reviewsList"></div>
+    </section>
+
+    <footer>
+      <p>© 2025 Tech Weather Store</p>
+    </footer>
+  </div>
+
+  <script src="common.js"></script>
+  <script src="product-page.js"></script>
+</body>
+</html>

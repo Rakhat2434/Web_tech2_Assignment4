@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+  <title>Register - Tech Weather Store</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="header-content">
+        <div>
+          <h1>⚡ Tech Weather Store</h1>
+          <p>Create account (user/admin)</p>
+        </div>
+      </div>
+
+      <nav class="nav">
+        <a class="nav-link" href="index.html">🏠 Home</a>
+        <a class="nav-link" href="about.html">ℹ️ About</a>
+        <a class="nav-link" href="admin.html">🛠️ Admin</a>
+        <div class="nav-right">
+          <a class="nav-link" href="login.html" id="navLogin">🔐 Login</a>
+          <a class="nav-link active" href="register.html" id="navRegister">📝 Register</a>
+          <button class="nav-link nav-btn hidden" id="navLogout">🚪 Logout</button>
+        </div>
+      </nav>
+    </header>
+
+    <div id="error" class="error hidden"></div>
+
+    <section class="page-card">
+      <div class="page-title">📝 Register</div>
+      <div class="page-subtitle">Create user or admin (for assignment demo)</div>
+
+      <div class="form-grid">
+        <label>Email</label>
+        <input id="email" type="email" placeholder="example@mail.com" />
+
+        <label>Password</label>
+        <input id="password" type="password" placeholder="min 6 chars" />
+
+        <label>Role</label>
+        <select id="role">
+          <option value="user" selected>user</option>
+          <option value="admin">admin</option>
+        </select>
+
+        <div class="btn-row">
+          <button onclick="register()">Create account</button>
+          <a class="nav-link" href="login.html">I already have account</a>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <p>© 2025 Tech Weather Store</p>
+    </footer>
+  </div>
+
+  <script src="common.js"></script>
+  <script src="auth.js"></script>
+</body>
+</html>
